@@ -2,15 +2,18 @@
 
 int main(void){
 	
-	float lower = 0.0;
-	float farh = lower;
-	float celsius;
-	float upper = 1.0;
-	float step = 0.1;
-	
-	while (farh <= upper) {
-		celsius = (5 / 9) * (farh - 32);
-		printf("%4.2f : %4.2f\n", farh, celsius);
-		farh = farh + step;
+	float r;
+
+	for (r = 1.0; r <= 10.0;) {
+		printf("%6.2f\n", 7 * r);
 		}
+	/*
+	float d = 0;
+	float up = 10;
+
+	while (d <= up){
+		printf("%6.2f", 7 * d);
+		d = d + 1;
+	}
+		*/
 }
