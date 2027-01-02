@@ -1,13 +1,39 @@
 # include <stdio.h>
 
-void reverse(int *arr, int length){
-	//printf("array: %d, len: %d\n", arr, leinght);
-		for (int i = length -1; i >= 0; i--) {
-		printf(" %d ", arr[i]);
+void print_arr(int *arr, int lenght) {
+
+	for (int i = 0; i < lenght; i++) {
+		printf("%d ", arr[i]);
 		}
 		printf("\n");
-		return arr;
 	}
+
+
+void reverse(int *arr, int length){
+
+	print_arr(arr, length);
+
+	int arr_copy[length];
+
+	for (int i = 0; i < length; i++) {
+		arr_copy[i] = arr[i];
+		}
+	
+	int copy_len = length;
+
+	for (int j = 0; j < length; j++){
+
+		while(copy_len > 0){
+
+			arr[j] = arr_copy[copy_len - 1];
+			copy_len  = copy_len - 1;
+			break;
+		}
+		}
+	print_arr(arr, length);
+	}
+	
+	
 	
 
 void main (){
